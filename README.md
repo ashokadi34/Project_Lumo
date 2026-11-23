@@ -136,7 +136,7 @@ For a Create React App-based application:
 npm start
 ```
 
-After starting the application, open the local URL displayed in the terminal.
+> After starting the application, open the local URL displayed in the terminal.
 
 ---
 
