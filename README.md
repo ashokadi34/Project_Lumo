@@ -100,7 +100,7 @@ git --version
 
 ## Getting Started
 
-Clone the repository:
+> Clone the repository:
 
 ```bash
 git clone https://github.com/ashokadi34/Project_Lumo.git
@@ -142,7 +142,7 @@ npm start
 
 ## Production Build
 
-Create a production-ready build:
+> Create a production-ready build:
 
 ```bash
 npm run build
