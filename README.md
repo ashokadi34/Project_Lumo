@@ -162,7 +162,7 @@ This project is designed to support UI and automation testing.
 npm test
 ```
 
-Testing can be extended to cover areas such as:
+> Testing can be extended to cover areas such as:
 
 * Functional testing
 * UI testing
