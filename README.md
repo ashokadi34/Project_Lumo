@@ -130,7 +130,7 @@ For a Vite-based application:
 npm run dev
 ```
 
-For a Create React App-based application:
+> For a Create React App-based application:
 
 ```bash
 npm start
@@ -154,7 +154,7 @@ The generated build can then be deployed to a suitable hosting platform.
 
 ## Testing
 
-This project is designed to support UI and automation testing.
+> This project is designed to support UI and automation testing.
 
 > If a test framework is configured in the project, run the available test command:
 
