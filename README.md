@@ -186,7 +186,7 @@ npm test
 npm run lint
 ```
 
-Use the following command to see the exact scripts configured in the project:
+> Use the following command to see the exact scripts configured in the project:
 
 ```bash
 npm run
