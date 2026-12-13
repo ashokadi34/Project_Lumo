@@ -175,7 +175,7 @@ npm test
 
 ## Available Scripts
 
-The available npm scripts depend on the configuration in `package.json`.
+> The available npm scripts depend on the configuration in `package.json`.
 
 Common scripts include:
 
