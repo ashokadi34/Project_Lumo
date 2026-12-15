@@ -106,7 +106,7 @@ git --version
 git clone https://github.com/ashokadi34/Project_Lumo.git
 ```
 
-Navigate to the frontend application:
+> Navigate to the frontend application:
 
 ```bash
 cd Project_Lumo/front_end_v1
