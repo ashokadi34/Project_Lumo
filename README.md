@@ -124,7 +124,7 @@ npm install
 
 > Start the development server using the script configured in `package.json`.
 
-For a Vite-based application:
+> For a Vite-based application:
 
 ```bash
 npm run dev
