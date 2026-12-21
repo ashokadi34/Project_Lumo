@@ -148,7 +148,7 @@ npm start
 npm run build
 ```
 
-The generated build can then be deployed to a suitable hosting platform.
+> The generated build can then be deployed to a suitable hosting platform.
 
 ---
 
