@@ -196,7 +196,7 @@ npm run
 
 ## Environment Variables
 
-If the application requires environment-specific configuration, create a `.env` file in the appropriate project directory.
+> If the application requires environment-specific configuration, create a `.env` file in the appropriate project directory.
 
 Example:
 
@@ -219,7 +219,7 @@ Add `.env` to `.gitignore`:
 
 ## Project Structure
 
-The project structure may evolve as new features and testing scenarios are added.
+> The project structure may evolve as new features and testing scenarios are added.
 
 Current frontend structure:
 
